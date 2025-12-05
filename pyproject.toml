@@ -1,0 +1,21 @@
+    [project]
+    name = "sbident"
+    version = "0.1.1"
+    description = "A Python library for querying the JPL Small Body Identification API"
+    readme = "README.md"
+    requires-python = ">=3.9"
+    license = "MIT"
+    authors = [
+        { name = "Ben Engebreth", email = "ben.engebreth@gmail.com" },
+    ]
+    dependencies = [
+        "requests",
+        "pandas>=2.1",
+        "astropy^5.3",
+    ]
+
+    [project.optional-dependencies]
+    dev = [
+        "black",
+        "flake8",
+    ]
